@@ -1,0 +1,7 @@
+setup.py
+FuncOrca/OrcaDatas.py
+FuncOrca/__init__.py
+FuncOrca.egg-info/PKG-INFO
+FuncOrca.egg-info/SOURCES.txt
+FuncOrca.egg-info/dependency_links.txt
+FuncOrca.egg-info/top_level.txt
