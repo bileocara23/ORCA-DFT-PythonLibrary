@@ -714,7 +714,7 @@ def pps_atoms(xyzarchive, path_pps, PPs_type):
     #catch atoms
     atoms = atomsxyz(xyzarchive)
 
-    #meet PPs <-> atoms
+    #join PPs <-> atoms
     pps_atoms = []
     for i in atoms:
         for j in filtred_pps:
@@ -724,6 +724,7 @@ def pps_atoms(xyzarchive, path_pps, PPs_type):
                 break
 
     return pps_atoms
+
 
 
 
